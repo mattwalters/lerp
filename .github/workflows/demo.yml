@@ -84,5 +84,5 @@ jobs:
       # casts` — the same command a local re-record runs. Installing all
       # three is the slowest thing in this repository's CI, which is why it
       # now happens on the runs above and not on every push.
-      - uses: charmbracelet/vhs-action@f6d7db07a432fcd3b06772628d36a57f96d95dcf # v2
+      - uses: charmbracelet/vhs-action@0aaf74bab0f8f2acdeb31659800925cce8923073 # v2
       - run: make casts VARIANTS=${{ matrix.variant }}
